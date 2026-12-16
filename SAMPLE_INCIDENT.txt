@@ -1,0 +1,8 @@
+Deviation ID: DEV-2026-014
+Product: Paracetamol API
+Batch Number: PCM-26041
+Date: 2026-10-28
+Process Step: Final drying
+Severity: Major
+
+During final drying of Paracetamol API batch PCM-26041, the recorded product moisture result was 0.72% w/w against an approved upper limit of 0.50% w/w. The deviation was identified by QC during in-process sampling at 14:20. The batch was placed on QA hold pending investigation. The dryer temperature trend and vacuum trend have not yet been reviewed. Equipment calibration status, filter integrity, material exposure time, and operator entries are pending verification. No confirmed assignable cause is currently established. Similar events have not yet been assessed. The production supervisor notified QA and retained the sample for confirmatory testing.
